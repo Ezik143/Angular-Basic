@@ -1,1 +1,15 @@
-<p>hello works!</p>
+<p>hello test!</p>
+
+<p>{{ title }}</p>
+
+
+<button [disabled]="isDisabled" (click)="onclick()">click me</button>
+
+<h1>{{ count() }}</h1>
+<h1>{{ double() }}</h1>
+
+<button (click)="increamentCounter()">+</button>
+<button (click)="decreaseCounter()">-</button>
+<button (click)="reset()">reset</button>
+
+<h1>{{ countLog }}</h1>
