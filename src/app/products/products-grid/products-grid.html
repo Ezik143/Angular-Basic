@@ -1,10 +1,7 @@
-<div class="grid">
-  <app-product-card></app-product-card>
-  <app-product-card></app-product-card>
-  <app-product-card></app-product-card>
-  <app-product-card></app-product-card>
-  <app-product-card></app-product-card>
-  <app-product-card></app-product-card>
-  <app-product-card></app-product-card>
-  <app-product-card></app-product-card>
+<div class="products-container">
+  <p>Total products: {{ product().length }}</p>
+
+  <div class="product-grid">
+    @for (product of product(); track product.id) {}
+  </div>
 </div>
